@@ -8,5 +8,7 @@ Description:
 
 The banking system Maloso is a long-term project aimed at apply and acquire knowledge about object-oriented programming.
 
+## Decision of design
 
+- Layered Structure
 
